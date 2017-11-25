@@ -1,4 +1,4 @@
-# JS Project Proposal: Mini-golf Game
+# Mini-golf Game
 
 ### Background
 
